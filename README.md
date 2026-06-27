@@ -2,6 +2,7 @@
 
 ## 📌 Project Overview
 This end-to-end business intelligence project analyzes over 10,000 bank customer records to identify high-risk churn segments and quantify lost deposit capital. By offloading complex feature engineering to **SQL Server** via robust staging tables and views, and layering an interactive, dynamic data model in **Power BI**, this project establishes a clean, performant "single source of truth" for stakeholder decision-making.
+![Bank Customer Churn Dashboard Preview](Assets/dashboard_preview.png)
 
 ### 🚀 Key Technical Highlights
 * **Data Layer Optimization:** Developed a robust database ingestion and abstraction pipeline in T-SQL to minimize semantic model overhead in Power BI.
