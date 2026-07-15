@@ -1,9 +1,5 @@
 USE BankChurnDB;
 
--- ================================================================
--- STEP 1: Create Permanent Table from your exact logic
--- ================================================================
-
 DROP TABLE IF EXISTS CustomerChurnCleaned;
 
 SELECT 
@@ -71,9 +67,6 @@ FROM CustomerChurn;
 
 
 
--- ================================================================
--- STEP 2: Create View on top of permanent table
--- ================================================================
 
 DROP VIEW IF EXISTS ChurnAnalysis;
 GO
